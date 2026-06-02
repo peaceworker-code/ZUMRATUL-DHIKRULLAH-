@@ -1,0 +1,105 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+:root{--green:#0b6b3a;--gold:#d4af37;
+}
+body{
+    font-family:Segoe UI,Arial,
+    sans-serif;background:#f5f7f5;
+    color:#222;
+}
+header{
+    background-image: url(./file_0000000087e071f49b2ef970efde2042.png);
+    background-size: cover;
+    background-position: center;
+    color:#000000;
+    text-align:center;
+    padding:180px 90px;
+    animation-name: head;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+}
+@keyframes head{
+    10%{
+        background-image: url(./file_0000000087e071f49b2ef970efde2042.png)
+    }
+    50%{
+        background-image: url(./file_000000005b2471f49d9c17e21014732b.png);
+    }
+    80%{
+        background-image: url(./file_00000000124c720aa048f576b8cc5529.png);
+    }
+}
+.hero-btn:hover{
+    background-color: green;
+    color: white;
+}
+.hero:hover{
+    background-color: #d4af37;
+    color: black;
+}
+header h1{
+    font-family: cursive;
+    font-size: 3rem;
+}
+header p{
+    font-size: 2rem;
+}
+nav{
+    position:sticky;
+    top:0;
+    background: rgb(170, 166, 115);
+    padding:15px;
+    text-align:center;
+}
+nav a{color:#fff;
+    text-decoration:none;
+    margin:0 42px;
+    align-items: center;
+    
+
+}
+section{padding:70px 20px;max-width:1200px;margin:auto}
+h2{
+    text-align:center;
+    color: rgb(170, 166, 115);
+    margin-bottom:25px
+}
+.cards{display:grid;
+    grid-template-columns:repeat(auto-fit,
+    minmax(250px,1fr));
+    gap:20px}
+.card{background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 3px 12px rgba(0,0,0,.1)
+}
+.stats{display:grid;
+    grid-template-columns:repeat(auto-fit,
+    minmax(180px,1fr));
+    gap:20px}
+.stat{background: rgb(170, 166, 115);
+    color:white;
+    padding:25px;
+    border-radius:12px;
+    text-align:center}
+.gallery{display:grid;
+    grid-template-columns:repeat(auto-fit,
+    minmax(250px,1fr));
+    gap:15px}
+.gallery img{width:100%;border-radius:10px}
+form input,form textarea{width:100%;padding:12px;margin:8px 0}
+
+button{
+    background:var(--green);color:white;border:none;padding:12px 20px;border-radius:8px
+}
+footer{
+    background:#083f23;color:white;text-align:center;padding:25px
+}
+.hero-btn{background:var(--gold);color:black;padding:12px 20px;border-radius:8px;text-decoration:none;display:inline-block;margin-top:20px
+}
+
